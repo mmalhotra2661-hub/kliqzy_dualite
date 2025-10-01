@@ -1,0 +1,14 @@
+import { Routes, Route, Navigate } from 'react-router-dom';
+import { LoginPage } from './pages/auth/LoginPage';
+
+function App() {
+    return (
+        <Routes>
+            <Route path="/" element={<Navigate to="/login" />} />
+            <Route path="/login" element={<LoginPage />} />
+            {/* Add other routes for signup, forgot-password etc. here */}
+        </Routes>
+    );
+}
+
+export default App;
